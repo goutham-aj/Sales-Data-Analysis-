@@ -2,28 +2,29 @@
 
 ##  Project Overview
 
-This project focuses on analysing sales data using Python to identify business trends, evaluate sales performance, and generate meaningful business insights.
+This project focuses on performing Exploratory Data Analysis (EDA) on a sales dataset using Python. The main objective is to analyse business performance, identify sales trends, evaluate profitability, and generate meaningful business insights.
 
-The analysis explores different aspects of sales, including product categories, regional performance, sales representatives, customer behaviour, payment methods, and sales channels.
+The project explores sales performance across different product categories, geographical regions, sales representatives, customer types, payment methods, and sales channels.
 
-The main objective is to understand business performance, identify areas for improvement, and support data-driven decision-making.
+Through data cleaning, feature engineering, statistical analysis, and visualization, this project aims to transform raw sales data into actionable business insights that support better decision-making.
 
 ##  Project Objectives
 
-- Analyse overall sales revenue, cost, and profit.
-- Identify the best-performing product categories.
-- Evaluate sales performance across different regions.
-- Analyse sales representatives' performance.
-- Understand new and returning customer behaviour.
-- Investigate the impact of discounts on profitability.
-- Compare online and retail sales performance.
-- Identify monthly sales trends.
-- Generate meaningful business insights and recommendations.
+- Analyse overall business performance using revenue, cost, and profit.
+- Identify the highest and lowest revenue-generating product categories.
+- Compare sales and profit across product categories.
+- Evaluate regional sales performance.
+- Analyse individual sales representative performance.
+- Understand new and returning customer purchasing behaviour.
+- Examine the relationship between discounts and profitability.
+- Analyse payment methods and sales channels.
+- Identify monthly and daily sales trends.
+- Generate business insights and recommendations.
 
 ##  Tools and Technologies
 
-- **Python** – Programming language.
-- **Pandas** – Data cleaning and manipulation.
+- **Python** – Programming and data analysis.
+- **Pandas** – Data cleaning, manipulation, and analysis.
 - **NumPy** – Numerical calculations.
 - **Matplotlib** – Data visualization.
 - **Seaborn** – Statistical data visualization.
@@ -31,93 +32,169 @@ The main objective is to understand business performance, identify areas for imp
 
 ##  Dataset Description
 
-The dataset contains sales transaction information with the following columns:
+The dataset contains sales transaction records with information about products, sales representatives, regions, customers, pricing, and payment methods.
+
+### Dataset Columns
 
 | Column | Description |
 |---|---|
-| Product_ID | Unique product identification |
-| Sale_Date | Date of sale |
-| Sales_Rep | Sales representative name |
-| Region | Sales region |
-| Sales_Amount | Total sales amount |
+| Product_ID | Unique product identification number |
+| Sale_Date | Date of the transaction |
+| Sales_Rep | Sales representative responsible for the sale |
+| Region | Geographical sales region |
 | Quantity_Sold | Number of units sold |
-| Product_Category | Product category |
+| Product_Category | Category of the product |
 | Unit_Cost | Cost per unit |
 | Unit_Price | Selling price per unit |
 | Customer_Type | New or returning customer |
-| Discount | Discount offered |
-| Payment_Method | Customer payment method |
-| Sales_Channel | Online or retail |
+| Discount | Discount offered to the customer |
+| Payment_Method | Method used for payment |
+| Sales_Channel | Online or retail sales channel |
 | Region_and_Sales_Rep | Combined region and sales representative |
+| Total_Sales | Total sales value calculated using quantity and unit price |
+| Total_Cost | Total cost calculated using quantity and unit cost |
+| Profit | Difference between total sales and total cost |
+| Year | Year extracted from the sale date |
+| Month | Month number extracted from the sale date |
+| Month_Name | Full month name |
+| Day | Day of the month |
+| Day_Name | Name of the weekday |
 
 ##  Project Workflow
 
 ### 1. Data Understanding
-- Explored dataset structure.
-- Checked rows, columns, and data types.
+- Explored the dataset structure and dimensions.
+- Checked column names and data types.
 - Generated statistical summaries.
+- Identified numerical and categorical variables.
 
 ### 2. Data Cleaning
-- Checked and handled missing values.
-- Removed duplicate records.
-- Cleaned unnecessary spaces.
-- Converted date columns into datetime format.
+- Checked missing values.
+- Identified and removed duplicate records.
+- Removed unnecessary spaces from categorical columns.
+- Converted the sale date column into datetime format.
+- Verified data types.
 
 ### 3. Feature Engineering
-- Extracted day, month, and year from sales dates.
-- Calculated total cost.
-- Calculated profit and profit margin.
-- Created additional columns for analysis.
 
-### 4. Exploratory Data Analysis (EDA)
+Created additional columns to improve the analysis:
 
-Performed analysis on:
+- Total Sales = Quantity Sold × Unit Price
+- Total Cost = Quantity Sold × Unit Cost
+- Profit = Total Sales − Total Cost
+- Extracted Year, Month, Month Name, Day, and Day Name from Sale Date.
 
-- Overall business performance.
-- Sales and profit by product category.
-- Regional sales performance.
-- Sales representative performance.
-- Customer type analysis.
-- Discount and profitability analysis.
-- Payment method analysis.
-- Sales channel analysis.
-- Monthly and quarterly sales trends.
-- Correlation analysis.
+### 4. Key Performance Indicator (KPI) Analysis
+
+Calculated important business metrics:
+
+- Total Revenue
+- Total Cost
+- Total Profit
+- Total Quantity Sold
+- Total Transactions
+- Average Sales
+- Average Profit
+- Overall Profit Margin
+
+### 5. Exploratory Data Analysis (EDA)
+
+Performed detailed analysis across different business dimensions:
+
+**Product Category Analysis**
+- Sales by product category.
+- Profit by product category.
+- Quantity sold by category.
+- Comparison of sales and profit across categories.
+
+**Regional Analysis**
+- Revenue by region.
+- Profit by region.
+- Quantity sold by region.
+- Regional product category performance.
+
+**Sales Representative Analysis**
+- Revenue generated by each representative.
+- Profit generated by each representative.
+- Number of transactions handled.
+- Sales representative performance across regions.
+
+**Customer Analysis**
+- New vs returning customer distribution.
+- Revenue by customer type.
+- Profit by customer type.
+- Average transaction value by customer type.
+
+**Discount Analysis**
+- Average discount by product category.
+- Discount vs sales relationship.
+- Discount vs profit relationship.
+
+**Payment Method Analysis**
+- Number of transactions by payment method.
+- Revenue generated by each payment method.
+
+**Sales Channel Analysis**
+- Online vs retail sales performance.
+- Revenue and profit by sales channel.
+- Average transaction value by channel.
+
+**Time-Series Analysis**
+- Monthly sales trends.
+- Monthly profit trends.
+- Quarterly sales performance.
+- Yearly sales performance.
+- Daily sales analysis.
+
+**Correlation Analysis**
+- Correlation between numerical variables.
+- Relationship between quantity, sales, cost, discount, and profit.
+
+##  Data Visualization
+
+Created visualizations using Matplotlib and Seaborn, including:
+
+- Bar charts
+- Grouped bar charts
+- Line charts
+- Pie charts
+- Scatter plots
+- Heatmaps
+- Correlation heatmaps
+
+These visualizations help identify sales patterns, profitability differences, and business performance across different categories.
 
 ##  Key Business Insights
 
-The analysis aims to identify:
+The analysis focuses on identifying:
 
-- The highest revenue-generating product category.
+- The leading revenue-generating product category.
 - The most profitable product category.
-- The best-performing sales region.
+- The best and lowest-performing regions.
 - The top-performing sales representative.
-- The contribution of returning customers to total revenue.
+- The contribution of returning customers to revenue.
 - The relationship between discounts and profitability.
 - The most popular payment method.
-- The difference between online and retail sales.
+- The better-performing sales channel.
 - The highest and lowest sales-performing months.
 
 ##  Business Recommendations
 
-Based on the analysis, the company can:
+Based on the findings, the company can consider the following strategies:
 
-- Focus on improving low-performing product categories.
-- Strengthen sales strategies in weaker regions.
-- Improve sales representative performance through training.
-- Encourage customer retention through loyalty programs.
-- Review discount strategies to maintain profitability.
-- Improve marketing strategies across sales channels.
-- Focus on cost optimization and increasing profit margins.
+- Strengthen sales strategies for low-performing product categories.
+- Improve marketing and sales activities in weaker regions.
+- Provide training and support to improve sales representative performance.
+- Introduce customer loyalty programs to encourage repeat purchases.
+- Review discount policies to maintain healthy profit margins.
+- Improve online and retail sales strategies.
+- Focus on cost optimization and profitability improvement.
 
 ##  Project Outcome
 
-This project helped develop practical knowledge of Python-based data analysis, data cleaning, exploratory data analysis, and data visualization.
+This project provided practical experience in Python-based data analysis, data cleaning, feature engineering, exploratory data analysis, and data visualization.
 
-It also provided an understanding of how to convert raw sales data into meaningful business insights that can support better business decisions.
-
-<img width="895" height="508" alt="Dashboard" src="https://github.com/user-attachments/assets/b33909d7-fdd5-46d5-86e8-321371fe94be" />
-
+It also helped develop an understanding of how to analyse business data, identify important trends, evaluate sales performance, and convert analytical findings into meaningful business recommendations.
 
 ##  Author
 
@@ -125,7 +202,7 @@ It also provided an understanding of how to convert raw sales data into meaningf
 
 Aspiring Data Analyst
 
-**Skills:** Python | Pandas | NumPy | Matplotlib | Seaborn | Exploratory Data Analysis
+**Technical Skills:** Python | Pandas | NumPy | Matplotlib | Seaborn | Exploratory Data Analysis
 
 ---
 
