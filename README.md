@@ -196,6 +196,9 @@ This project provided practical experience in Python-based data analysis, data c
 
 It also helped develop an understanding of how to analyse business data, identify important trends, evaluate sales performance, and convert analytical findings into meaningful business recommendations.
 
+<img width="895" height="508" alt="Dashboard" src="https://github.com/user-attachments/assets/ba5bb6dc-b9a4-4256-a5ce-1b132d627a96" />
+
+
 ##  Author
 
 **Goutham Krishna**
